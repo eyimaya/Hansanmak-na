@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Han-san Makına .Ltd. Şti.</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<h2>HANSAN MAKİNA</h2>
+</div>
+
+<nav>
+
+<a href="#anasayfa">Ana Sayfa</a>
+
+<a href="#hakkimizda">Hakkımızda</a>
+
+<a href="#urunler">İmalatlarımız</a>
+
+<a href="#iletisim">İletişim</a>
+
+</nav>
+
+</header>
+
+<section class="hero" id="anasayfa">
+
+<h1>Endüstriyel Makina ve Parça İmalatı</h1>
+
+<p>Kaliteli üretim • Güvenilir hizmet • Profesyonel çözümler</p>
+
+<a href="#iletisim" class="btn">Teklif Al</a>
+
+</section>
+
+<section id="hakkimizda" class="about">
+
+<h2>Hakkımızda</h2>
+
+<p>
+
+Hansan Makina Ltd. Şti. olarak talaşlı imalat, özel makina imalatı,
+
+yedek parça üretimi ve endüstriyel çözümler sunmaktayız.
+
+Müşteri memnuniyetini ön planda tutarak kaliteli ve zamanında üretim
+
+anlayışıyla faaliyet göstermekteyiz.
+
+</p>
+
+</section>
+
+<section id="urunler" class="gallery">
+
+<h2>İmalatlarımız</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="images/makina1.jpg">
+<h3>Özel Makina</h3>
+</div>
+
+<div class="card">
+<img src="images/makina2.jpg">
+<h3>CNC İşleme</h3>
+</div>
+
+<div class="card">
+<img src="images/makina3.jpg">
+<h3>Yedek Parça</h3>
+</div>
+
+<div class="card">
+<img src="images/makina4.jpg">
+<h3>Metal İmalat</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="iletisim" class="contact">
+
+<h2>İletişim</h2>
+
+<p><strong>Firma:</strong> Hansan Makina Ltd. Şti.</p>
+
+<p><strong>Telefon:</strong> +90 5XX XXX XX XX</p>
+
+<p><strong>E-posta:</strong> info@hansanmakina.com</p>
+
+<p><strong>Adres:</strong> Buraya firma adresinizi yazabilirsiniz.</p>
+
+</section>
+
+<footer>
+
+© 2026 Hansan Makina Ltd. Şti. Tüm Hakları Saklıdır.
+
+</footer>
+
+</body>
+</html>
